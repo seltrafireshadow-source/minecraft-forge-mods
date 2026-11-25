@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "modid",
+    "name": "Mod Saya",
+    "description": "Contoh mod Forge 1.7.10.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Kamu"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

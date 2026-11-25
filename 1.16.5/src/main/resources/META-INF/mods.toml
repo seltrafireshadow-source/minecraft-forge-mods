@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="modid"
+version="${fileVersion}"
+displayName="Mod Saya"
+description='''
+Contoh mod Forge 1.16.5.
+'''
+
+[[dependencies.modid]]
+modId="forge"
+mandatory=true
+versionRange="[36,)"
+ordering="NONE"
+side="BOTH"
