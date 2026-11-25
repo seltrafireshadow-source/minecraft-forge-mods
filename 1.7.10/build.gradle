@@ -1,14 +1,14 @@
 buildscript {
     repositories {
-        maven { url = 'https://maven.minecraftforge.net' }
-        maven { url = 'https://files.minecraftforge.net/maven' }
         mavenCentral()
+        maven { url = 'https://maven.minecraftforge.net' }
     }
     dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+        // FG 2.x tidak mendukung 1.7.10; pakai fork FG 1.2 yang masih dirawat.
+        classpath('com.anatawa12.forge:ForgeGradle:1.2-1.1.+') { changing = true }
     }
 }
-apply plugin: 'net.minecraftforge.gradle.forge'
+apply plugin: 'forge'
 
 version = '1.0.0'
 group = 'com.github.nama.modid'
@@ -35,6 +35,6 @@ tasks.withType(JavaCompile) {
 
 task deobfJar(type: Jar) {
     from sourceSets.main.output
-    classifier = 'deobf'
+    archiveClassifier.set('deobf')
 }
 artifacts { archives deobfJar }
